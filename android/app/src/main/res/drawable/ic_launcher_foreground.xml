@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Isotipo de Explora Ecuador: sol, montañas nevadas y sendero. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,23.64 a30.36,30.36 0 1,1 0,60.72 a30.36,30.36 0 1,1 0,-60.72 z"
+        android:strokeColor="#DDA853"
+        android:strokeWidth="2.3" />
+    <group>
+        <clip-path android:pathData="M54,26.3 a27.7,27.7 0 1,1 0,55.4 a27.7,27.7 0 1,1 0,-55.4 z" />
+        <path
+            android:fillColor="#DDA853"
+            android:pathData="M61.9,47.4 m-8.6,0 a8.6,8.6 0 1,1 17.2,0 a8.6,8.6 0 1,1 -17.2,0 z" />
+        <path
+            android:fillColor="#436850"
+            android:pathData="M46.1,77.8 L64.6,48.7 L84.4,77.8 Z" />
+        <path
+            android:fillColor="#FBF7EE"
+            android:pathData="M23.6,77.8 L47.4,40.8 L71.2,77.8 Z" />
+        <path
+            android:fillColor="#DDA853"
+            android:pathData="M47.4,40.8 L41.5,50 L45.4,48.1 L48.1,51.4 L50.7,48.1 L53.3,50 Z" />
+        <path
+            android:pathData="M40.8,80.4 Q55.3,73.8 47.4,68.5 Q40.8,63.9 48.7,59.3"
+            android:strokeColor="#DDA853"
+            android:strokeLineCap="round"
+            android:strokeWidth="2" />
+    </group>
+</vector>

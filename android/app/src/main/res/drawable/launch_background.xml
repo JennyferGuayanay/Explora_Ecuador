@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo verde bosque mientras inicia Flutter; enlaza con la bienvenida. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/verde_bosque" />
+</layer-list>
